@@ -1,0 +1,52 @@
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 1000px;
+    color:aquamarine ;
+    
+}
+li:hover{
+    background-color: gray;
+    color: white;
+}
+input{
+    height: 30px;
+    width:900px;
+    display: inline;
+    margin: 20px;
+    margin-left: 200px;
+}
+.box{
+width:320px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    display:inline-block;
+}
+img{
+    padding: 10px;
+    height: 150px;
+    width:300px;
+}
+p:hover{
+    background-color:black;
+    color:gray;
+}
+.about{
+text-align: center;
+margin: 20px;
+}
+.contact{
+    background-color: black;
+    color:white;
+
+}
+h3,h5{
+    text-align: center;
+}
